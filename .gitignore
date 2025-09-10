@@ -1,0 +1,15 @@
+# Ignorar credenciais sensíveis
+server/credentials.json
+
+# Ignorar arquivos de upload
+server/uploads/
+
+# Ignorar dependências do Node.js
+server/node_modules/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar logs
+*.log
